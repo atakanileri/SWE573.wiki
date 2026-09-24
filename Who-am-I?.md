@@ -1,0 +1,1 @@
+I am Atakan İleri. I am studying Software Engineering at Bogazici and currently working at a fine-dining restaurant as guest relations specialist and in-house software developer. I graduated from Bilgi University and majored in Digital Game Design.
